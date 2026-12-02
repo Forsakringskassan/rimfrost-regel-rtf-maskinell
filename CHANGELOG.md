@@ -2,13 +2,16 @@
 
 Changelog of rimfrost-regel-rtf-maskinell.
 
-## 1.2.1 (2026-11-22)
+## 1.3.0 (2026-12-02)
+
+### Features
+
+-  Bump dependencies ([f5a91](https://github.com/Forsakringskassan/rimfrost-regel-rtf-maskinell/commit/f5a912d7d2cf5c7) Lars Persson)  
 
 ### Dependency updates
 
-- update forsakringskassan/rimfrost-framework-regel action to v1.6.2 ([38f78](https://github.com/Forsakringskassan/rimfrost-regel-rtf-maskinell/commit/38f780e261804f1) renovate[bot])  
-- update forsakringskassan/.github digest to 1c8b290 ([260ce](https://github.com/Forsakringskassan/rimfrost-regel-rtf-maskinell/commit/260ceb282c2e4ed) renovate[bot])  
-## rimfrost-1_3 (2026-11-20)
+- update forsakringskassan/rimfrost-framework-regel action to v1.7.0 ([70697](https://github.com/Forsakringskassan/rimfrost-regel-rtf-maskinell/commit/70697f84408972a) renovate[bot])  
+## 1.2.1 (2026-11-22)
 
 ### Bug Fixes
 
@@ -21,6 +24,8 @@ Changelog of rimfrost-regel-rtf-maskinell.
 
 ### Dependency updates
 
+- update forsakringskassan/rimfrost-framework-regel action to v1.6.2 ([38f78](https://github.com/Forsakringskassan/rimfrost-regel-rtf-maskinell/commit/38f780e261804f1) renovate[bot])  
+- update forsakringskassan/.github digest to 1c8b290 ([260ce](https://github.com/Forsakringskassan/rimfrost-regel-rtf-maskinell/commit/260ceb282c2e4ed) renovate[bot])  
 - update forsakringskassan/rimfrost-framework-regel action to v1.6.1 ([33b0e](https://github.com/Forsakringskassan/rimfrost-regel-rtf-maskinell/commit/33b0e9f2b28616b) renovate[bot])  
 - update forsakringskassan/rimfrost-framework-regel action to v1.6.0 ([308b2](https://github.com/Forsakringskassan/rimfrost-regel-rtf-maskinell/commit/308b27d7567d19c) renovate[bot])  
 - update forsakringskassan/.github digest to cbc0db8 ([59738](https://github.com/Forsakringskassan/rimfrost-regel-rtf-maskinell/commit/59738810fa0afa8) renovate[bot])  
