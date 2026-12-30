@@ -2,6 +2,23 @@
 
 Changelog of rimfrost-regel-rtf-maskinell.
 
+## 1.4.0 (2026-12-29)
+
+### Features
+
+-  lägg till dep-check workflow för interna beroenden ([84ee6](https://github.com/Forsakringskassan/rimfrost-regel-rtf-maskinell/commit/84ee6661e660612) Ulf Slunga)  
+
+### Bug Fixes
+
+-  **deps**  update dependency se.fk.rimfrost.adapter.folkbokford:rimfrost-adapter-folkbokford to v1.1.9 ([fa334](https://github.com/Forsakringskassan/rimfrost-regel-rtf-maskinell/commit/fa3341be679f439) renovate[bot])  
+
+### Dependency updates
+
+- update dependency org.wiremock:wiremock to v3.13.3 ([1d27a](https://github.com/Forsakringskassan/rimfrost-regel-rtf-maskinell/commit/1d27a3981d76038) renovate[bot])  
+- update forsakringskassan/.github digest to 28e041c ([6cb38](https://github.com/Forsakringskassan/rimfrost-regel-rtf-maskinell/commit/6cb389a73cc4f98) renovate[bot])  
+- update forsakringskassan/rimfrost-framework-regel action to v1.7.2 ([50fb8](https://github.com/Forsakringskassan/rimfrost-regel-rtf-maskinell/commit/50fb877687a38dc) renovate[bot])  
+- update dependency se.fk.rimfrost.framework.regel:rimfrost-framework-regel to v1.7.2 ([df6ce](https://github.com/Forsakringskassan/rimfrost-regel-rtf-maskinell/commit/df6ce2edb7de532) renovate[bot])  
+- update forsakringskassan/rimfrost-framework-regel action to v1.7.1 ([4ab79](https://github.com/Forsakringskassan/rimfrost-regel-rtf-maskinell/commit/4ab7924b725ce57) renovate[bot])  
 ## 1.3.0 (2026-12-02)
 
 ### Features
